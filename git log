@@ -1,0 +1,48 @@
+[33mcommit 6db725820827bcb3700266e8a574db35aa0c1728[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/new_test[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 1bb1f67 9dde642
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:39:13 2026 +0545
+
+    merge
+
+[33mcommit 9dde642d747d4998f4f595f444b990991fedcc3c[m[33m ([m[1;32mhotfix/bug[m[33m)[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:37:01 2026 +0545
+
+    fix declare var a in hotfix/bug
+
+[33mcommit 1bb1f674eacf5dabe9e3cc2f10897fa14add184d[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:36:10 2026 +0545
+
+    fix declare var a
+
+[33mcommit d27350e8c3157ffcc5618e19e1b4b944a14457d0[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:32:55 2026 +0545
+
+    fix add test
+
+[33mcommit c22fc405fe9d50d106406cd1e313cea6b0b8e70c[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:23:37 2026 +0545
+
+    fix file added
+
+[33mcommit fb00cd253e5108e600d2d8a12a56f8428ffabfe9[m[33m ([m[1;32mtest[m[33m, [m[1;32mfeature/login[m[33m)[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:15:03 2026 +0545
+
+    js basics
+
+[33mcommit 2982e9c96e1d4a59ec32b0db1fb3736397e1bda6[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:09:48 2026 +0545
+
+    js dataType
+
+[33mcommit 4f4ae24de46ceb4be457fadec2ffcb9ec65c7bb6[m
+Author: Bishakha Tuladhar <bishakhatuladhar@gmail.com>
+Date:   Wed Feb 25 14:08:02 2026 +0545
+
+    js variable
